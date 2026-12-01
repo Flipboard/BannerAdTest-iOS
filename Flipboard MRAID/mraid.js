@@ -21,7 +21,7 @@
 
 	// Some ads cancel touch events in order to implement swipeable areas, which
 	// can break flipping when the ad is fullscreen.
-	// See: https://jira.flipboard.com/browse/IPH-12835
+	// See: https://atlassian.flipboard.com/browse/IPH-12835
 	// To workaround this, override the native preventDefault() mechanism and
 	// disallow for any touch events so that we can guarantee flip gestures get
 	// forwarded to the native gesture recognizer.
